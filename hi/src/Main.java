@@ -3,20 +3,17 @@ import java.util.Scanner;//TIP To <b>Run</b> code, press <shortcut actionId="Run
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        Student studentDaniyar= new Student();
+        studentDaniyar.name="Daniyar";
+        studentDaniyar.age=18;
+        studentDaniyar.group="SE-2667";
 
-        int a=scanner.nextInt();
-        int[] c=new int[a];
-        for(int i=0; i<c.length; i++) {
-            c[i] = scanner.nextInt();
-        }
-        for(int i=0; i<c.length; i++) {
-            if(c[i]>c[i+1]){
-                c[i]=c[i+1];
-            } else{
-                continue;
-            }
-            System.out.println(c[i]);
-        }
+        System.out.println(studentDaniyar.name);
+        System.out.println(studentDaniyar.age);
+        System.out.println(studentDaniyar.group);
+
+        Student studentErqanat = new Student(name="Erqanat", age=34, group="SE=2667"){}
+        System.out.println(studentErqanat.name);
 
     }
 }
